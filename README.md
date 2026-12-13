@@ -5,7 +5,7 @@
 <h3 align="center">Can't code. Ships anyway.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Zero+code.+Full+AI.;Learning+by+shipping.;Leveling+up+with+AI." alt="Typing line" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&repeat=false&lines=Zero+code.+Full+AI.;Learning+by+shipping.;Leveling+up+with+AI." alt="Typing line" />
 </p>
 
 ---
@@ -34,8 +34,8 @@
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SaintEvilKim&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=SaintEvilKim&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SaintEvilKim&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=SaintEvilKim&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub streak" height="165" />
 </p>
 
 <p align="center">
