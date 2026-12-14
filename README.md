@@ -11,6 +11,8 @@ No coding background. I build software by directing AI, and this profile is the 
 
 - **[conto](https://github.com/SaintEvilKim/conto)**: AI agents that show receipts. A control tower + 3 AI teams for Claude Code.
 
+<a href="https://github.com/SaintEvilKim/conto"><img src="assets/conto-demo.gif" alt="conto demo: one request, two teams, every hand-off checked" width="100%"></a>
+
 ### Level-up log
 
 - **Now**: running an AI team on Claude Code → [conto](https://github.com/SaintEvilKim/conto)
