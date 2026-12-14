@@ -26,3 +26,15 @@ No coding background. I build software by directing AI, and this profile is the 
 -->
 
 Tools: Claude Code · Python · GitHub
+
+<details>
+<summary>한국어</summary>
+
+### 코딩은 못 해도 결과물은 냅니다.
+
+코딩을 배운 적은 없습니다. AI를 지휘해서 소프트웨어를 만들고, 이 프로필이 그 기록입니다.
+
+- **[conto](https://github.com/SaintEvilKim/conto)**: 일한 근거를 남기는 AI 에이전트. Claude Code에서 쓰는 관제탑 하나와 AI 팀 셋.
+- **지금**: Claude Code로 AI 팀을 운영하는 중 → [conto](https://github.com/SaintEvilKim/conto)
+
+</details>
