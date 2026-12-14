@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" aria-label="SaintEvilKim">
+  <rect x="0.5" y="0.5" width="879" height="179" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="48" y="86" fill="#e6edf3" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">SaintEvilKim</text>
+  <text x="50" y="122" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="16">&gt; prompt &#8594; build &#8594; ship <tspan fill="#3fb950">&#9612;</tspan></text>
+  </svg>
