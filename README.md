@@ -13,6 +13,8 @@ No coding background. I build software by directing AI, and this profile is the 
 
 <a href="https://github.com/SaintEvilKim/conto"><img src="assets/conto-demo.gif" alt="conto demo: one request, two teams, every hand-off checked" width="100%"></a>
 
+- **[starautopsy](https://github.com/SaintEvilKim/starautopsy)**: five statistical signals about a GitHub repository's stars, from public archive data. Signals, not verdicts. `pip install starautopsy`
+
 ### Level-up log
 
 - **Lv.0** · Oct 2025: started using AI for real
@@ -32,6 +34,7 @@ Tools: Claude Code · Python · GitHub
 코딩을 배운 적은 없습니다. AI를 지휘해서 소프트웨어를 만들고, 이 프로필이 그 기록입니다.
 
 - **[conto](https://github.com/SaintEvilKim/conto)**: 일한 근거를 남기는 AI 에이전트. Claude Code에서 쓰는 관제탑 하나와 AI 팀 셋.
+- **[starautopsy](https://github.com/SaintEvilKim/starautopsy)**: GitHub 저장소가 받은 별의 공개 기록에서 통계 신호 다섯 가지를 보여 주는 도구. 판정은 하지 않습니다. `pip install starautopsy`
 
 ### 레벨업 기록
 
