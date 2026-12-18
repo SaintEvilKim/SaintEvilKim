@@ -15,6 +15,7 @@ No coding background. I build software by directing AI, and this profile is the 
 
 - **[starautopsy](https://github.com/SaintEvilKim/starautopsy)**: five statistical signals about a GitHub repository's stars, from public archive data. Signals, not verdicts. `pip install starautopsy`
 - **[oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon)**: a business-plan wizard for first-time grant applicants (Claude Code skill). Answer questions, get draft text for each field; missing facts stay blank instead of being made up.
+- **[business-plan-reviewer](https://github.com/SaintEvilKim/business-plan-reviewer)**: reads a finished grant business plan the way a reviewer would, before you submit (Claude Code skill). Checks every evaluation item, flags unsourced or conflicting numbers, and never invents a score.
 - **[mallang-pdf](https://github.com/SaintEvilKim/mallang-pdf)**: a cute Windows app that bundles photos, from iPhone HEIC to JPG, into one PDF.
 - **[word-page-shot](https://github.com/SaintEvilKim/word-page-shot)**: a free Windows app that saves a Word document that won't print as one image per page.
 
@@ -39,6 +40,7 @@ Tools: Claude Code · Python · GitHub
 - **[conto](https://github.com/SaintEvilKim/conto)**: 일한 근거를 남기는 AI 에이전트. Claude Code에서 쓰는 관제탑 하나와 AI 팀 셋.
 - **[starautopsy](https://github.com/SaintEvilKim/starautopsy)**: GitHub 저장소가 받은 별의 공개 기록에서 통계 신호 다섯 가지를 보여 주는 도구. 판정은 하지 않습니다. `pip install starautopsy`
 - **[oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon)**: "지원사업 처음이에요" 한 마디로 시작하는 사업계획서 마법사(Claude Code 스킬). 질문에 답하면 칸별 문안까지, 없는 사실은 지어내지 않고 빈칸으로 남깁니다.
+- **[business-plan-reviewer](https://github.com/SaintEvilKim/business-plan-reviewer)**: 사업계획서, 내기 전에 심사위원 눈으로. 평가항목 대조부터 예상 질문까지, 근거 없는 점수는 매기지 않는 지원사업 신청서 검토 스킬(Claude Code 스킬).
 - **[mallang-pdf](https://github.com/SaintEvilKim/mallang-pdf)**: 아이폰 HEIC부터 JPG까지, 사진을 PDF 한 파일로 묶는 귀여운 윈도우 프로그램.
 - **[word-page-shot](https://github.com/SaintEvilKim/word-page-shot)**: 출력 안 되는 워드 문서를 한 장씩 이미지로 저장하는 무료 윈도우 프로그램.
 
